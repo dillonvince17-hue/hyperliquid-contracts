@@ -1,0 +1,2 @@
+https://github.com/github/docs/blob/f8cddd70cbdf4ea08e5858cb71a7ebae0634e0f6/content/actions/how-tos/write-workflows/choose-what-workflows-do/use-github-cli.md<img width="1080" height="2316" alt="73b2a58b-41f5-4d12-8168-3c20b672cfb8-1_all_67" src="https://github.com/user-attachments/assets/710e873e-ed92-47a8-bea3-c38da0731847" />
+<img width="984" height="2051" alt="103" src="https://github.com/user-attachments/assets/6904d306-f55f-4591-ac1f-d1b05f8a55b0" />
